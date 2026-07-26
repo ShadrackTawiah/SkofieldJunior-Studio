@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkofieldJunior</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="icon" type="image/png" sizes="62x62" href="./image/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:ital@0;1&family=Space+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="INDEX.css">
+    <link rel="stylesheet"
+href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    
+   
+</head>
+<body>
+
+    <nav class="dashboard-controls" aria-label="Portfolio configuration dashboard">
+        <button class="dashboard-btn active" id="btnModeSpread" onclick="switchViewMode('spread')">Book Spread</button>
+        <button class="dashboard-btn" id="btnModeScroll" onclick="switchViewMode('scroll')">Scroll Flow</button>
+        <span style="color: #444; width: 1px; height: 15px; background: #444;"></span>
+        
+    </nav>
+
+    <main class="portfolio-container" id="portfolioViewBox">
+        
+        <div class="mode-spread" id="magazineSpreadFrame">
+            
+            <section class="spread-pane pane-left fade-in-up" id="pagePaneLeft">
+                <div class="page-number">01</div>
+                
+                <div class="yellow-accent-block" style="top: 40px; left: 40px; width: 140px; height: 170px;"></div>
+                
+               <div class="hero-title-group">
+
+    <img
+        src="./image/logo.png"
+        alt="Skofield Logo"
+        class="hero-logo">
+
+    <h1>SHADRACK<br>TAWIAH</h1>
+
+    <p class="hero-subtitle">
+        Full Stack Developer • UI/UX Designer • Digital Solutions
+    </p>
+
+</div>
+
+                <div class="image-container-placeholder" style="height: 320px; margin-top: 40px;">
+                    <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="opacity: 0.3; color: var(--dark-charcoal);"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path><circle cx="12" cy="13" r="4"></circle></svg>
+                    <div style="position: absolute; bottom: 15px; left: 15px; font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: 1px;">CO-FOUNDER G-TECH [cite: 2]</div>
+                </div>
+
+                <div style="margin-top: 30px; display: flex; justify-content: space-between; font-size: 0.75rem; font-family: var(--font-mono); text-transform: uppercase;">
+                    <div>Accra, Ghana </div>
+                    <div>Est. </div>
+                </div>
+            </section>
+
+            <section class="spread-pane pane-right fade-in-up" id="pagePaneRight">
+                <div class="page-number">02</div>
+                
+                <div>
+                    <h2 style="font-size: 2rem; font-weight: 900; text-transform: uppercase; letter-spacing: -1px; line-height: 1;">Index of Offerings</h2>
+                    <p style="font-size: 0.85rem; color: var(--muted-gray); margin-top: 5px;">Click to skip to project chapters</p>
+                    
+                    <ul class="toc-list">
+                        <li class="toc-item" onclick="jumpToChapter(2)">
+                            <span class="toc-item-title">01 / Profile & Specialization</span>
+                            <span class="toc-item-dots"></span>
+                            <span class="toc-item-page">P. 03</span>
+                        </li>
+                        <li class="toc-item" onclick="jumpToChapter(2)">
+                            <span class="toc-item-title">02 / Dynamic Pricing Engine</span>
+                            <span class="toc-item-dots"></span>
+                            <span class="toc-item-page">P. 04</span>
+                        </li>
+                        <li class="toc-item" onclick="jumpToChapter(3)">
+                            <span class="toc-item-title">03 / Core Systems Gallery</span>
+                            <span class="toc-item-dots"></span>
+                            <span class="toc-item-page">P. 05</span>
+                        </li>
+                        <li class="toc-item" onclick="jumpToChapter(3)">
+                            <span class="toc-item-title">04 / Instant Communication Sim</span>
+                            <span class="toc-item-dots"></span>
+                            <span class="toc-item-page">P. 06</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="image-container-placeholder" 
+         style="
+            width:500px;
+            height:500px;
+            margin:40px auto;
+            position:relative;
+            overflow:hidden;
+            border-radius:0px;
+            animation:imageReveal 1.5s ease;
+         ">
+
+
+        <img 
+            src="./image/Skofield.png"
+            alt="SKOFIELD Photography"
+            style="
+                width:200%;
+                height:200%;
+                object-fit:contain;
+                transition:transform 0.6s ease;
+                animation:imageZoom 5s infinite alternate;
+            "
+        >
+
+
+        <div style="
+            position:absolute;
+            bottom:15px;
+            left:15px;
+            font-family:var(--font-mono);
+            font-size:0.75rem;
+            color:white;
+            background:rgba(0,0,0,0.6);
+            padding:8px 15px;
+            letter-spacing:2px;
+        ">
+            SKOFIELD PHOTOGRAPHY
+        </div>
+
+    </div>
+
+                <div style="background: var(--light-gray); padding: 20px; border-top: 4px solid var(--dark-charcoal); margin-top: 40px;">
+                    <p style="font-family: var(--font-serif); font-size: 1.05rem; font-style: italic; line-height: 1.5; color: #333;">
+                        "Combining technical problem-solving with creative storytelling to build engaging and user-focused digital experiences." [cite: 3]
+                    </p>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <div class="spread-nav-container">
+        <button class="nav-arrow-btn" id="btnPrevPage" onclick="changeSpreadPage(-1)" aria-label="Previous Page Spread" style="opacity: 0.3; cursor: not-allowed;">←</button>
+        <span id="spreadIndicator" style="font-family: var(--font-mono); font-size: 0.8rem; font-weight: bold;">SPREAD 01 / 03</span>
+        <button class="nav-arrow-btn" id="btnNextPage" onclick="changeSpreadPage(1)" aria-label="Next Page Spread">→</button>
+    </div>
+
+    <div class="mobile-nav">
+    <button onclick="changeSpreadPage(-1)">
+        &#10094;
+    </button>
+
+    <button onclick="changeSpreadPage(1)">
+        &#10095;
+    </button>
+</div>
+
+
+<script src="INDEX.js"></script>
+</body>
+
+</html>
